@@ -1,4 +1,4 @@
-import { dadJoke } from "../test/joker.test";
+import { dadJoke } from "../joker";
 
 export async function testDadJoke() {
   const joke = await dadJoke();
