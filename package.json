@@ -1,0 +1,20 @@
+{
+  "name": "sigvel-joker",
+  "version": "0.0.1",
+  "description": "Application that tells jokes",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sigvel/joker.git"
+  },
+  "author": "Sigvel\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[C\u001b[C\u001b[C\u001b[C\u001b[C",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Sigvel/joker/issues"
+  },
+  "homepage": "https://github.com/Sigvel/joker#readme"
+}
