@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/Sigvel/joker/issues"
   },
-  "homepage": "https://github.com/Sigvel/joker#readme"
+  "homepage": "https://github.com/Sigvel/joker#readme",
+  "dependencies": {
+    "one-liner-joke": "^1.2.2"
+  }
 }
